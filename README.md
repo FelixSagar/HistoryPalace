@@ -4,11 +4,10 @@
 
 A desktop app for writing and keeping your life as chapters. Built from scratch with Python and tkinter, with a dark theme system and a built-in text editor.
 
-<img width="1916" height="1078" alt="text_editor_dashboard" src="https://github.com/user-attachments/assets/f38360c6-c387-487f-b92d-c81acd6a35d7" />
-<img width="1912" height="1078" alt="dashboard" src="https://github.com/user-attachments/assets/4906e3da-f471-406b-8dad-0225e3b43572" />
-<img width="1917" height="1078" alt="enter_name_menu" src="https://github.com/user-attachments/assets/4136d683-eee2-4740-bd1b-8220e45b9c0a" />
 <img width="1917" height="1078" alt="main_menu" src="https://github.com/user-attachments/assets/960ec9e6-175f-483d-bfab-316f50ddef21" />
-
+<img width="1917" height="1078" alt="enter_name_menu" src="https://github.com/user-attachments/assets/4136d683-eee2-4740-bd1b-8220e45b9c0a" />
+<img width="1912" height="1078" alt="dashboard" src="https://github.com/user-attachments/assets/4906e3da-f471-406b-8dad-0225e3b43572" />
+<img width="1916" height="1078" alt="text_editor_dashboard" src="https://github.com/user-attachments/assets/f38360c6-c387-487f-b92d-c81acd6a35d7" />
 
 > **v1.0 is intentionally incomplete.** It does the core job well, and there is a lot more planned.
 
