@@ -32,8 +32,8 @@ A desktop app for writing and keeping your life as chapters. Built from scratch 
 ## Getting started
 
 ```bash
-git clone https://github.com/MeInMyPrimeAgain/history-palace.git
-cd history-palace
+git clone https://github.com/FelixSagar/HistoryPalace.git
+cd HistoryPalace\v1.0
 python main.py
 ```
 
@@ -105,6 +105,7 @@ history-palace/
 ## Credits
 
 - Built by [FelixSagar](https://github.com/FelixSagar) Also known as **Lucky Sagar**
+- The README.md is written mostly by AI, and History Palace has been built with 0 AI as it is a learning project.
 - Several color themes are inspired by well-known palettes: [Catppuccin](https://github.com/catppuccin/catppuccin), [Tokyo Night](https://github.com/folke/tokyonight.nvim), [Dracula](https://draculatheme.com) and [Nord](https://www.nordtheme.com). The Golden Emerald theme is original
 
 ## License
