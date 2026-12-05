@@ -1,0 +1,74 @@
+{
+    "classic_golden_emerald_dark": {
+        "BG": "#1F351B",
+        "FG": "#D4AF37",
+        "ACCENT1": "#2E4D28",
+        "ACCENT2": "#EAE0C8"
+    },
+    "catppuccin_mocha_dark": {
+        "BG": "#1E1E2E",
+        "FG": "#F9E2AF",
+        "ACCENT1": "#313244",
+        "ACCENT2": "#CDD6F4"
+    },
+    "tokyo_night_dark": {
+        "BG": "#24283B",
+        "FG": "#7AA2F7",
+        "ACCENT1": "#414868",
+        "ACCENT2": "#C0CAF5"
+    },
+    "dracula_dark": {
+        "BG": "#282A36",
+        "FG": "#BD93F9",
+        "ACCENT1": "#44475A",
+        "ACCENT2": "#F8F8F2"
+    },
+    "nord_frost_dark": {
+        "BG": "#2E3440",
+        "FG": "#88C0D0",
+        "ACCENT1": "#3B4252",
+        "ACCENT2": "#ECEFF4"
+    },
+    "copper_horizon_dark": {
+        "BG": "#18242D",
+        "FG": "#D6A86A",
+        "ACCENT1": "#34434C",
+        "ACCENT2": "#F0E4D2"
+    },
+    "velvet_rose_dark": {
+        "BG": "#211A2C",
+        "FG": "#E0A0C6",
+        "ACCENT1": "#423149",
+        "ACCENT2": "#F1DCE9"
+    },
+    "moss_and_stone_dark": {
+        "BG": "#202B26",
+        "FG": "#A3C181",
+        "ACCENT1": "#39463E",
+        "ACCENT2": "#E0E5D9"
+    },
+    "cosmic_indigo_dark": {
+        "BG": "#211F35",
+        "FG": "#A99BFF",
+        "ACCENT1": "#3B3657",
+        "ACCENT2": "#E5DFF7"
+    },
+    "ember_and_ash_dark": {
+        "BG": "#30251F",
+        "FG": "#E69B67",
+        "ACCENT1": "#514039",
+        "ACCENT2": "#F0DFCF"
+    },
+    "arctic_lagoon_dark": {
+        "BG": "#172A33",
+        "FG": "#66D9C1",
+        "ACCENT1": "#304550",
+        "ACCENT2": "#D8EBE9"
+    },
+    "obsidian_silver_dark": {
+        "BG": "#101112",
+        "FG": "#E4E4E4",
+        "ACCENT1": "#292B2E",
+        "ACCENT2": "#F5F5F5"
+    }
+}
